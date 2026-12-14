@@ -4,7 +4,7 @@ Un traitement de texte et un tableur simples, installables comme une appli (PWA)
 
 ## État
 
-Étape 1 en cours : prototype jetable du module Texte dans `prototypes/texte/` (rapport : `docs/rapports/etape-1-prototype-texte.md`). L'appli elle-même n'existe pas encore.
+Étape 1 terminée : prototype jetable du module Texte dans `prototypes/texte/` (rapport : `docs/rapports/etape-1-prototype-texte.md`), SuperDoc 1 retenu. Prochaine étape : le socle de l’appli (étape 2). L’appli elle-même n’existe pas encore.
 
 ## Lancer le prototype Texte
 

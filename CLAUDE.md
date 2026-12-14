@@ -28,7 +28,7 @@
 - Ne mets jamais de vrais documents dans le projet ni dans Git. Pour les tests, fabrique de faux documents sans données personnelles dans tests/fixtures/.
 - Ne modifie rien en dehors du dossier du projet.
 - Si tu bloques deux fois sur le même problème, arrête-toi et explique-moi la situation au lieu de tourner en rond.
-- Avant d'installer une bibliothèque, vérifie sa version actuelle, sa licence et qu'elle est maintenue. Uniquement du libre et gratuit (MIT, Apache, BSD, ISC, GPL, AGPL ; SIL OFL pour les polices) : jamais de licence « non commerciale », d'essai ou de fonction payante.
+- Avant d'installer une bibliothèque, vérifie sa version actuelle, sa licence et qu'elle est maintenue. Uniquement du libre et gratuit (MIT, Apache, BSD, ISC, GPL, AGPL ; SIL OFL pour les polices ; MPL-2.0 pour les dictionnaires, accord du 14/12/2026) : jamais de licence « non commerciale », d'essai ou de fonction payante.
 - Tiens à jour un README.md qui explique en quelques lignes comment lancer l'appli et la mettre en ligne.
 
 ## Technique (décidée : ne change rien sans m'en parler)
@@ -36,6 +36,8 @@
 - Texte : SuperDoc (édition native du .docx : pages, en-têtes, pieds de page, tableaux), avec notre propre barre d'outils.
   - **Uniquement SuperDoc 1.x** (étiquette npm « legacy », version figée, ex. `superdoc@1.47.7`), choix du 14/12/2026. **Jamais SuperDoc 2** : il installe `@superdoc/docx-engine`, sous licence propriétaire (redistribution interdite). Après chaque installation, vérifier que `node_modules/@superdoc/docx-engine` n'existe pas.
   - Toujours `telemetry: { enabled: false }` (activée par défaut dans SuperDoc), plus le verrou réseau (Content-Security-Policy `connect-src 'self'`).
+  - Correcteur : fournisseur de correction de SuperDoc (`proofing.provider`) avec nspell + dictionnaire Grammalecte (`dictionary-fr`, MPL-2.0) dans un Web Worker. Le correcteur du navigateur ne peut pas souligner en vue Pages (zone de saisie cachée).
+  - Petit écran (iPhone) : vue « Lecture » d'office (`viewOptions: { layout: 'web' }`), vue Pages par un bouton. Décidé avec moi le 14/12/2026.
   - Détails et pièges : docs/rapports/etape-1-prototype-texte.md.
 - Tableur : HyperFormula (licenseKey « gpl-v3 », langue frFR, séparateur « ; », virgule décimale) + une grille faite maison. Lecture/écriture .xlsx avec une bibliothèque libre et maintenue (ExcelJS ou équivalent, à vérifier).
 - Fichiers : enregistrement direct dans le fichier sur Chrome/Edge (File System Access API) ; sur Safari (Mac), iPhone et iPad, ouverture par le sélecteur de fichiers (Finder sur Mac, app Fichiers sur iPhone/iPad) et enregistrement via « Partager » ou téléchargement (la bibliothèque browser-fs-access peut aider).

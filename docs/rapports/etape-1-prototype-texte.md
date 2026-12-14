@@ -51,15 +51,17 @@ Testé dans Chromium (le moteur de Chrome), WebKit (le moteur de Safari) et WebK
 - Tout le reste de ce qui est embarqué : MIT, ISC, BSD, Apache, ou encore plus permissif (MIT-0, CC0, BlueOak). Aucune licence non commerciale, d'essai ou payante.
 - Outils de développement : Vite 8.4.3, React 19.3.1, Playwright 1.66.0, docx 9.16.2 (pour fabriquer les documents d'essai), tous libres.
 
-## À vérifier par toi
+## Essais de Paul (14 décembre 2026)
 
-Sur ton vrai iPhone (même Wi-Fi que le Mac) et sur le Mac : voir la liste de vérifications dans le message de fin d'étape.
+- Mac (Safari) : le prototype marche.
+- iPhone (Safari, par le Wi-Fi) : le prototype marche. Saisie au clavier, soulignement des fautes et « Enregistrer » (fichier dans Fichiers › Téléchargements) essayés : tout a marché.
+- Au premier essai, « ça ne marche pas sur Safari » venait seulement du fait que le serveur du prototype n'était pas lancé.
 
-## Décisions à prendre ensemble
+## Décisions prises avec Paul (14 décembre 2026)
 
-1. **Garder SuperDoc 1 pour le module Texte ?** Ma recommandation : **oui**.
-2. **Accepter la licence MPL-2.0 pour le dictionnaire français ?** Ma recommandation : **oui**, en l'ajoutant à ta liste pour les dictionnaires uniquement. Sans lui, le soulignement des fautes ne marcherait qu'en vue Lecture.
-3. **Vue Lecture d'office sur iPhone** (vue Pages accessible par un bouton) : ça te va ?
+1. **SuperDoc 1 est gardé** pour le module Texte, version figée, jamais la version 2.
+2. **Licence MPL-2.0 acceptée pour les dictionnaires** : correcteur nspell + dictionnaire Grammalecte.
+3. **Vue Lecture d'office sur iPhone**, vue Pages accessible par un bouton.
 
 ## Notes techniques (pour les prochaines sessions)
 
