@@ -1,0 +1,29 @@
+{
+  "name": "prototype-texte",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Prototype jetable de l'étape 1 : SuperDoc 1 avec une mini barre d'outils maison",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "preparer": "node scripts/fabriquer-docx.mjs && node scripts/copier-dictionnaire.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "npm run preparer && vite build && playwright test"
+  },
+  "dependencies": {
+    "dictionary-fr": "3.0.0",
+    "nspell": "2.1.5",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "superdoc": "1.47.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "docx": "9.16.2",
+    "fflate": "0.8.4",
+    "vite": "8.4.3"
+  }
+}

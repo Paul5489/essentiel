@@ -1,0 +1,27 @@
+# Essentiel
+
+Un traitement de texte et un tableur simples, installables comme une appli (PWA), qui fonctionnent sans connexion et n'envoient rien sur internet. Voir `docs/CAHIER_DES_CHARGES.md` et `docs/PLAN.md`.
+
+## État
+
+Étape 1 en cours : prototype jetable du module Texte dans `prototypes/texte/` (rapport : `docs/rapports/etape-1-prototype-texte.md`). L'appli elle-même n'existe pas encore.
+
+## Lancer le prototype Texte
+
+```bash
+cd prototypes/texte
+npm install
+npm run preparer   # fabrique les documents d'essai et copie le dictionnaire
+npm run build
+npm run preview    # http://localhost:5190 (et http://<adresse du Mac>:5190 sur le même Wi-Fi)
+```
+
+Tests automatiques (Chrome, Safari, taille iPhone) : `npm test`.
+
+## Mise en ligne
+
+Pas encore : prévue à l'étape 2.
+
+## Licence
+
+AGPL-3.0.

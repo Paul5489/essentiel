@@ -1,0 +1,48 @@
+:root {
+  --fond: #eef0f3;
+  --barre: #ffffff;
+  --texte: #1d1f23;
+  --bord: #c9ced6;
+  --accent: #2357c6;
+  color-scheme: light dark;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --fond: #1b1d21; --barre: #26292e; --texte: #eceef1; --bord: #454a52; --accent: #8fb0ff; }
+}
+html, body { margin: 0; height: 100%; background: var(--fond); color: var(--texte); }
+.appli { display: flex; flex-direction: column; height: 100dvh; }
+.barre {
+  display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+  padding: max(8px, env(safe-area-inset-top)) 10px 8px; background: var(--barre); border-bottom: 1px solid var(--bord);
+}
+.bouton {
+  min-height: 44px; min-width: 44px; padding: 0 12px; border: 1px solid var(--bord); border-radius: 8px;
+  background: transparent; color: var(--texte); font: inherit; font-size: 15px; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.bouton:hover:not(:disabled) { border-color: var(--accent); }
+.bouton:disabled { opacity: .45; cursor: default; }
+.separateur { width: 1px; align-self: stretch; background: var(--bord); margin: 0 2px; }
+.etat { margin: 0; padding: 6px 12px; font-size: 13px; border-bottom: 1px solid var(--bord); }
+.document { flex: 1; overflow: auto; }
+#editeur { min-height: 100%; }
+.document.lecture #editeur { padding: 8px 16px env(safe-area-inset-bottom); box-sizing: border-box; }
+/* Fautes d'orthographe : vague rouge bien visible (la règle de SuperDoc utilise « spelling-error », peu rendu). */
+.superdoc-page .sd-proofing-spelling {
+  text-decoration: underline wavy #e53e3e !important;
+  text-decoration-thickness: 1.5px !important;
+  text-underline-offset: 2px;
+  text-decoration-skip-ink: none;
+}
+
+@page { size: A4; margin: 0; }
+@media print {
+  .barre, .etat { display: none !important; }
+  .presentation-editor__pages { gap: 0 !important; padding: 0 !important; margin: 0 !important; }
+  .superdoc-page { box-shadow: none !important; border: none !important; margin: 0 !important; break-after: page; }
+  .superdoc-page:last-child { break-after: auto; }
+  .appli { display: block; height: auto; }
+  .document { overflow: visible; }
+  html, body { background: #fff; }
+}

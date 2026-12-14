@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "prototype-texte",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "prototypes/texte", "run", "preview"],
+      "port": 5190
+    }
+  ]
+}

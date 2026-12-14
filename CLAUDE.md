@@ -34,6 +34,9 @@
 ## Technique (décidée : ne change rien sans m'en parler)
 - TypeScript + Vite + React. PWA (vite-plugin-pwa) : fonctionne hors connexion et prévient quand une nouvelle version est disponible.
 - Texte : SuperDoc (édition native du .docx : pages, en-têtes, pieds de page, tableaux), avec notre propre barre d'outils.
+  - **Uniquement SuperDoc 1.x** (étiquette npm « legacy », version figée, ex. `superdoc@1.47.7`), choix du 14/12/2026. **Jamais SuperDoc 2** : il installe `@superdoc/docx-engine`, sous licence propriétaire (redistribution interdite). Après chaque installation, vérifier que `node_modules/@superdoc/docx-engine` n'existe pas.
+  - Toujours `telemetry: { enabled: false }` (activée par défaut dans SuperDoc), plus le verrou réseau (Content-Security-Policy `connect-src 'self'`).
+  - Détails et pièges : docs/rapports/etape-1-prototype-texte.md.
 - Tableur : HyperFormula (licenseKey « gpl-v3 », langue frFR, séparateur « ; », virgule décimale) + une grille faite maison. Lecture/écriture .xlsx avec une bibliothèque libre et maintenue (ExcelJS ou équivalent, à vérifier).
 - Fichiers : enregistrement direct dans le fichier sur Chrome/Edge (File System Access API) ; sur Safari (Mac), iPhone et iPad, ouverture par le sélecteur de fichiers (Finder sur Mac, app Fichiers sur iPhone/iPad) et enregistrement via « Partager » ou téléchargement (la bibliothèque browser-fs-access peut aider).
 - Stockage interne : IndexedDB (brouillons, versions, documents récents), en demandant au navigateur un stockage persistant.
