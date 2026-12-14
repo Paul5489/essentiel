@@ -19,6 +19,8 @@ Ce qui m'agace dans Word et Excel : la complexité et la difficulté à trouver 
 
 ## 4. Fichiers et sécurité
 - Formats : .docx pour le texte ; .xlsx et .csv pour le tableur. Pas de format maison.
+- Pour partager un texte : Word (.docx), lisible et modifiable dans Word, Pages, LibreOffice et Google Docs ; PDF, lisible partout.
+- Les anciens formats et ceux d'autres logiciels (.doc, .odt, .pages) ne s'ouvrent pas : un message clair explique comment les convertir en .docx (par exemple avec Pages).
 - Mac (Chrome/Edge) : ⌘S enregistre directement dans le fichier ; si possible, un double-clic sur un .docx/.xlsx dans le Finder l'ouvre dans Essentiel.
 - Safari (Mac), iPhone et iPad : ouvrir depuis le Finder (Mac) ou l'app Fichiers (iPhone/iPad) ; enregistrer via « Partager → Enregistrer dans Fichiers » ou par téléchargement.
 - Sauvegarde automatique du brouillon toutes les quelques secondes : fermer l'appli par erreur ne fait rien perdre.
@@ -33,6 +35,10 @@ Base :
 - Gras, italique, souligné, couleur du texte, surlignage ; taille ; alignement (gauche, centré, droite, justifié) ; interligne ; listes à puces et numérotées ; retrait.
 - Polices : une liste courte (6 au maximum), plus celles des documents reçus. Embarquer des polices libres « métriquement compatibles » (Carlito pour Calibri, Caladea pour Cambria, Liberation Sans pour Arial, Liberation Serif pour Times New Roman), pour que les lignes et les pages tombent au même endroit que dans Word, sur Mac comme sur iPhone.
 - Annuler/rétablir, rechercher/remplacer, compteur de mots, correcteur orthographique français.
+- Exposant et indice (« 1er », « m² », « H₂O »).
+- Liens : insérer, modifier et retirer un lien vers une page web.
+- Coller sans mise en forme, et un bouton « Effacer la mise en forme ».
+- Zoom : agrandir ou réduire l'affichage.
 
 Mise en page :
 - Affichage en pages A4 avec marges, comme dans Word ; orientation portrait/paysage ; 3 réglages de marges (normales, étroites, larges).
