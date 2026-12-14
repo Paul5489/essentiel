@@ -1,0 +1,1 @@
+function e(e){return e.asyncDispose??Symbol.for(`Symbol.asyncDispose`)}var t=e(Symbol);function n(e,n){Object.defineProperty(e,t,{configurable:!0,writable:!0,value:n})}function r(e){return e.dispose??Symbol.for(`Symbol.dispose`)}var i=r(Symbol);function a(e,t){Object.defineProperty(e,i,{configurable:!0,writable:!0,value:t})}export{a as n,n as t};

@@ -1,0 +1,1 @@
+function e(e){return{kind:`pivotError`,code:e}}function t(e){return typeof e==`object`&&!!e&&e.kind===`pivotError`}var n={sum:`Sum`,count:`Count`,average:`Average`,max:`Max`,min:`Min`,product:`Product`,countNums:`Count Numbers`,stdDev:`StdDev`,stdDevP:`StdDevP`,var:`Var`,varP:`VarP`},r=new Set(Object.keys(n));export{e as i,r as n,t as r,n as t};

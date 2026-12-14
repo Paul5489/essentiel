@@ -1,0 +1,1 @@
+var e=new Map([[0,`#NULL!`],[7,`#DIV/0!`],[15,`#VALUE!`],[23,`#REF!`],[29,`#NAME?`],[36,`#NUM!`],[42,`#N/A`],[43,`#GETTING_DATA`]]),t=new Map([...e].map(([e,t])=>[t,e]));function n(t){return e.get(t)}function r(e){return t.get(e.trim().toUpperCase())}function i(){return[...t.keys()]}export{n,i as r,r as t};

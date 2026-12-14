@@ -1,0 +1,1 @@
+export{t as detectContainerType}from"./detect-container-B6sqy7HZ.es-LA0SZfl8.js";

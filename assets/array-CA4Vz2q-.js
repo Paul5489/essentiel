@@ -1,0 +1,1 @@
+function e(e,t){let n=t.length;for(let r=0;r<n;r++)e.push(t[r])}export{e as t};
