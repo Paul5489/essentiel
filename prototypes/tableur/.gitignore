@@ -1,0 +1,4 @@
+.venv/
+test-results/
+playwright-report/
+public/essais/

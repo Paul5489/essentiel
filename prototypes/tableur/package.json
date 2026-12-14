@@ -1,0 +1,28 @@
+{
+  "name": "prototype-tableur",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Prototype jetable de l'étape 7 : HyperFormula 3.5 en français, lecture/écriture .xlsx, graphiques",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "documonster": "0.34.0",
+    "exceljs": "4.4.0",
+    "hyperformula": "3.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "fflate": "0.8.4",
+    "vite": "8.4.3",
+    "vitest": "5.1.2"
+  }
+}

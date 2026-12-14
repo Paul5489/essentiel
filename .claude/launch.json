@@ -4,8 +4,24 @@
     {
       "name": "prototype-texte",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["--prefix", "prototypes/texte", "run", "preview"],
+      "runtimeArgs": [
+        "--prefix",
+        "prototypes/texte",
+        "run",
+        "preview"
+      ],
       "port": 5190
+    },
+    {
+      "name": "prototype-tableur",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "prototypes/tableur",
+        "run",
+        "preview"
+      ],
+      "port": 5191
     }
   ]
 }

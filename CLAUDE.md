@@ -40,6 +40,8 @@
   - Petit écran (iPhone) : vue « Lecture » d'office (`viewOptions: { layout: 'web' }`), vue Pages par un bouton. Décidé avec moi le 14/12/2026.
   - Détails et pièges : docs/rapports/etape-1-prototype-texte.md.
 - Tableur : HyperFormula (licenseKey « gpl-v3 », langue frFR, séparateur « ; », virgule décimale) + une grille faite maison. Lecture/écriture .xlsx avec une bibliothèque libre et maintenue (ExcelJS ou équivalent, à vérifier).
+  - **Uniquement HyperFormula 3.5.0** (version figée, GPL), choix du 14/12/2026. **Jamais HyperFormula 4.x** : propriétaire depuis le 02/12/2026 (avec la clé `gpl-v3`, les fonctions renvoient `#LIC!`).
+  - Détails et pièges (dates, VRAI/FAUX, noms français, fonctions manquantes) : docs/rapports/etape-7-prototype-tableur.md.
 - Fichiers : enregistrement direct dans le fichier sur Chrome/Edge (File System Access API) ; sur Safari (Mac), iPhone et iPad, ouverture par le sélecteur de fichiers (Finder sur Mac, app Fichiers sur iPhone/iPad) et enregistrement via « Partager » ou téléchargement (la bibliothèque browser-fs-access peut aider).
 - Stockage interne : IndexedDB (brouillons, versions, documents récents), en demandant au navigateur un stockage persistant.
 - Tests : Vitest pour la logique, Playwright (Chromium + WebKit, profil iPhone) pour l'interface.
