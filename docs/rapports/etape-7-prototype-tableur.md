@@ -46,10 +46,11 @@ Prototype jetable dans `prototypes/tableur/`, classeurs d'essai dans `tests/fixt
 - ExcelJS 4.4.0 (MIT) : testé puis **déconseillé**.
 - Outils de test : Vitest 5.1.2 (MIT), Playwright 1.66.0 (Apache-2.0), openpyxl 3.1.5 (MIT, en Python, pour fabriquer les fichiers d'essai et servir de deuxième avis).
 
-## Décisions à prendre avec Paul
+## Décisions prises avec Paul (14 décembre 2026)
 
-1. **documonster à la place d'ExcelJS** pour lire et écrire les .xlsx ? Recommandation : **oui**.
-2. **Graphiques dessinés par Essentiel**, enregistrés par documonster ? Recommandation : **oui**.
+1. **HyperFormula 3.5.0**, figée (la 4.0 est propriétaire).
+2. **documonster à la place d'ExcelJS** pour lire et écrire les .xlsx.
+3. **Graphiques dessinés par Essentiel**, enregistrés dans le fichier par documonster.
 
 ## Notes techniques (pour les prochaines sessions)
 

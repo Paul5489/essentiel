@@ -39,8 +39,9 @@
   - Correcteur : fournisseur de correction de SuperDoc (`proofing.provider`) avec nspell + dictionnaire Grammalecte (`dictionary-fr`, MPL-2.0) dans un Web Worker. Le correcteur du navigateur ne peut pas souligner en vue Pages (zone de saisie cachée).
   - Petit écran (iPhone) : vue « Lecture » d'office (`viewOptions: { layout: 'web' }`), vue Pages par un bouton. Décidé avec moi le 14/12/2026.
   - Détails et pièges : docs/rapports/etape-1-prototype-texte.md.
-- Tableur : HyperFormula (licenseKey « gpl-v3 », langue frFR, séparateur « ; », virgule décimale) + une grille faite maison. Lecture/écriture .xlsx avec une bibliothèque libre et maintenue (ExcelJS ou équivalent, à vérifier).
+- Tableur : HyperFormula (licenseKey « gpl-v3 », langue frFR, séparateur « ; », virgule décimale) + une grille faite maison. Lecture/écriture .xlsx avec **documonster** (Apache-2.0, version figée, ex. `documonster@0.34.0`), choix du 14/12/2026 : ExcelJS plante dès qu'un fichier contient un graphique.
   - **Uniquement HyperFormula 3.5.0** (version figée, GPL), choix du 14/12/2026. **Jamais HyperFormula 4.x** : propriétaire depuis le 02/12/2026 (avec la clé `gpl-v3`, les fonctions renvoient `#LIC!`).
+  - Graphiques : dessinés par Essentiel (barres, courbes, camembert), enregistrés dans le .xlsx par documonster (visibles dans Excel et Numbers). Choix du 14/12/2026.
   - Détails et pièges (dates, VRAI/FAUX, noms français, fonctions manquantes) : docs/rapports/etape-7-prototype-tableur.md.
 - Fichiers : enregistrement direct dans le fichier sur Chrome/Edge (File System Access API) ; sur Safari (Mac), iPhone et iPad, ouverture par le sélecteur de fichiers (Finder sur Mac, app Fichiers sur iPhone/iPad) et enregistrement via « Partager » ou téléchargement (la bibliothèque browser-fs-access peut aider).
 - Stockage interne : IndexedDB (brouillons, versions, documents récents), en demandant au navigateur un stockage persistant.
