@@ -44,6 +44,7 @@
   - Graphiques : dessinés par Essentiel (barres, courbes, camembert), enregistrés dans le .xlsx par documonster (visibles dans Excel et Numbers). Choix du 14/12/2026.
   - Détails et pièges (dates, VRAI/FAUX, noms français, fonctions manquantes) : docs/rapports/etape-7-prototype-tableur.md.
 - Fichiers : enregistrement direct dans le fichier sur Chrome/Edge (File System Access API) ; sur Safari (Mac), iPhone et iPad, ouverture par le sélecteur de fichiers (Finder sur Mac, app Fichiers sur iPhone/iPad) et enregistrement via « Partager » ou téléchargement (la bibliothèque browser-fs-access peut aider).
-- Stockage interne : IndexedDB (brouillons, versions, documents récents), en demandant au navigateur un stockage persistant.
+- Stockage interne : IndexedDB avec Dexie (choix du 14/12/2026) : brouillons, versions, documents récents, en demandant au navigateur un stockage persistant.
 - Tests : Vitest pour la logique, Playwright (Chromium + WebKit, profil iPhone) pour l'interface.
 - Licence du projet : AGPL-3.0, compatible avec SuperDoc et HyperFormula.
+- Mise en ligne : GitHub Pages, dépôt public `Paul5489/essentiel` (accord du 14/12/2026), adresse https://paul5489.github.io/essentiel/, commande `npm run publier`. Commits avec l'adresse anonyme `196360979+Paul5489@users.noreply.github.com`, jamais l'e-mail personnel.

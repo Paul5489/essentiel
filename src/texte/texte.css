@@ -1,0 +1,18 @@
+.editeur-texte { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+.zone-texte { flex: 1; overflow: auto; }
+.zone-texte.lecture > div { padding: 8px 16px env(safe-area-inset-bottom); box-sizing: border-box; }
+/* Fautes d'orthographe : vague rouge bien visible (la règle de SuperDoc utilise « spelling-error », peu rendu). */
+.superdoc-page .sd-proofing-spelling {
+  text-decoration: underline wavy #e53e3e !important;
+  text-decoration-thickness: 1.5px !important;
+  text-underline-offset: 2px;
+  text-decoration-skip-ink: none;
+}
+@page { size: A4; margin: 0; }
+@media print {
+  .barre-haut, .barre-outils, .bandeau, .onglets { display: none !important; }
+  .zone-texte { overflow: visible; }
+  .presentation-editor__pages { gap: 0 !important; padding: 0 !important; margin: 0 !important; }
+  .superdoc-page { box-shadow: none !important; border: none !important; margin: 0 !important; break-after: page; }
+  .superdoc-page:last-child { break-after: auto; }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "essentiel",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Essentiel : un traitement de texte et un tableur simples, installables, qui fonctionnent sans connexion",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "preparer": "node scripts/copier-dictionnaire.mjs",
+    "dev": "npm run preparer && vite",
+    "build": "npm run preparer && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:interface": "npm run build && playwright test",
+    "icones": "node scripts/icones.mjs",
+    "publier": "node scripts/publier.mjs"
+  },
+  "dependencies": {
+    "browser-fs-access": "0.39.0",
+    "dexie": "4.4.7",
+    "dictionary-fr": "3.0.0",
+    "documonster": "0.34.0",
+    "fflate": "0.8.4",
+    "hyperformula": "3.5.0",
+    "nspell": "2.1.5",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "superdoc": "1.47.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "fake-indexeddb": "6.2.9",
+    "vite": "8.4.3",
+    "vite-plugin-pwa": "2.0.0",
+    "vitest": "5.1.2"
+  }
+}
