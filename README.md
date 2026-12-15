@@ -28,6 +28,8 @@ npm run publier
 
 Le script refuse de publier si des modifications ne sont pas enregistrées dans Git ou si un test échoue, puis envoie le dossier construit sur la branche `gh-pages` (GitHub Pages). L'appli installée propose ensuite « Mettre à jour ».
 
+Vérifier la version en ligne (Chromium et WebKit, hors connexion compris) : `node scripts/verifier-en-ligne.mjs`.
+
 ## Organisation
 
 - `src/` : l'appli (`ecrans/` les écrans, `stockage/` la base interne, `fichiers/` ouvrir, enregistrer, exporter, `texte/` l'éditeur de texte avec SuperDoc 1, `tableur/` le tableur avec HyperFormula 3.5 et documonster).
